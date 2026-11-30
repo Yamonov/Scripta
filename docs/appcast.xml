@@ -3,44 +3,32 @@
     <channel>
         <title>Scripta</title>
         <item>
-            <title>2.1.4</title>
-            <pubDate>Mon, 23 Nov 2026 13:25:25 +0900</pubDate>
-            <sparkle:version>584</sparkle:version>
-            <sparkle:shortVersionString>2.1.4</sparkle:shortVersionString>
+            <title>2.1.5</title>
+            <pubDate>Mon, 30 Nov 2026 21:25:09 +0900</pubDate>
+            <sparkle:version>600</sparkle:version>
+            <sparkle:shortVersionString>2.1.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.6</sparkle:minimumSystemVersion>
             <description xml:lang="en"><![CDATA[
-<h2>Version 2.1.4</h2>
+<h2>Version 2.1.5</h2>
 <ul>
-<li>Improvements to history/frequency groups
-<ul>
-<li>You can now switch between history and frequency by clicking their icons in the panel.</li>
-<li>History/frequency groups can now be collapsed.</li>
-<li>Added a menu option to exclude favorites and items with assigned keyboard shortcuts.</li>
-</ul>
-</li>
-<li>Fixed an issue where clicking while holding the Command key could prevent the SCRIPTMETA popup from appearing.
-</li>
-<li>Other minor bug fixes
-</li>
+<li>Reduced CPU and memory usage to improve performance.</li>
+<li>Added a Reset submenu to the gear menu. You can use it to stop waiting for a script if Scripta! becomes unresponsive after running an AppleScript that explicitly targets a different version of an Adobe app.</li>
+<li>Removed Quit from the gear menu. To quit Scripta!, use the menu bar.</li>
+<li>Updated what the panel shows while a script is running. You can now stop waiting directly from the panel.</li>
+<li>Fixed other minor bugs.</li>
 </ul>
 ]]></description>
             <description xml:lang="ja"><![CDATA[
-<h2>Version 2.1.4</h2>
+<h2>Version 2.1.5</h2>
 <ul>
-<li>履歴/頻度グループの改善
-<ul>
-<li>パネル上から履歴/頻度アイコンクリックで表示を切り替えられるようにしました。</li>
-<li>履歴/頻度グループを畳めるようにしました</li>
-<li>お気に入りやショートカットキー設定したものを除外する設定をメニュー内に用意しました</li>
-</ul>
-</li>
-<li>commandキーを押しながらクリックしたとき、SCRIPTMETAポップアップが表示されなくなる問題を修正
-</li>
-<li>その他細かなバグフィックス
-</li>
+<li>CPU使用率とメモリ使用量を削減し、パフォーマンスを改善しました。</li>
+<li>リセットメニューを新設し、歯車アイコンメニューからスクリプト実行待ち状態を解除できます。他のバージョンを明示指定したAppleScriptを実行してしまい、Scripta!の操作ができなくなったときに使用します。</li>
+<li>歯車アイコンメニューから終了メニューを削除しました。終了はメニューバーから行ってください。</li>
+<li>スクリプト実行中のパネル内表示を調整しました。Scripta!の待機状態をここからも解除できます。</li>
+<li>その他軽微なバグを修正しました。</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/Yamonov/Scripta/releases/download/v2.1.4/Scripta-2.1.4.zip" length="34305015" type="application/octet-stream" sparkle:edSignature="YK78aPhc5wYdG2xZDJNTFBnFeB2Q47gosVLPgusp+ba0a6s94r+72qtgwA046v4GAXRB0ZAREjv23bSKeYmDDg=="/>
+            <enclosure url="https://github.com/Yamonov/Scripta/releases/download/v2.1.5/Scripta-2.1.5.zip" length="34099874" type="application/octet-stream" sparkle:edSignature="ahQ09u61Wa5LXzzUCLsrlhJ2kfE6lsKGd4Rc30yjHU2ZVaD2e8DzKOZNDkGHJlVLRKhFGqLK4OycSuxa1D94Cw=="/>
         </item>
     </channel>
 </rss>

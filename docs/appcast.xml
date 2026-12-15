@@ -3,50 +3,44 @@
     <channel>
         <title>Scripta</title>
         <item>
-            <title>2.1.7</title>
-            <pubDate>Tue, 15 Dec 2026 00:09:49 +0900</pubDate>
-            <sparkle:version>702</sparkle:version>
-            <sparkle:shortVersionString>2.1.7</sparkle:shortVersionString>
+            <title>2.1.8</title>
+            <pubDate>Tue, 15 Dec 2026 17:06:44 +0900</pubDate>
+            <sparkle:version>723</sparkle:version>
+            <sparkle:shortVersionString>2.1.8</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.6</sparkle:minimumSystemVersion>
             <description xml:lang="en"><![CDATA[
-<h2>Version 2.1.7</h2>
+<h2>Version 2.1.8</h2>
 <ul>
-  <li>Fixed several issues with exporting and importing keyboard shortcut settings.
+  <li>Folder pop-up improvements
     <ul>
-      <li>Exports now include shortcuts shared across all tabs.</li>
-      <li>Fixed an issue that prevented shortcuts assigned to folder pop-ups and aliases, as well as favorites, from being restored correctly.</li>
-      <li>Fixed an issue that could cause existing assignments to be changed or deleted unexpectedly during import.</li>
+      <li>Added an automatic mode for alternating row colors in lists and improved the UI.</li>
     </ul>
   </li>
-  <li>Fixed shortcut conflict detection and corrected the list of changes shown when confirming a shortcut assignment.</li>
-  <li>Fixed an issue where the list in Preferences &gt; Shortcuts could remain stuck on “Loading…”.</li>
-  <li>Fixed an issue where Scripta! could refuse to run a script via AppleScript because it incorrectly detected a duplicate Script-ID when the same script was also registered through an alias.</li>
-  <li>Updated Sparkle, the automatic update framework, to 2.11.0.</li>
-  <li>Fixed other minor issues.</li>
+  <li>Bug fixes
+    <ul>
+      <li>Fixed an issue that could cause keyboard shortcuts to stop working.</li>
+    </ul>
+  </li>
+  <li>Fixed other issues with the UI, app features, and AppleScript.</li>
 </ul>
-<p><strong>If you back up your keyboard shortcut settings</strong></p>
-<p>Settings exported with earlier versions may be missing shortcuts shared across all tabs or other settings. We recommend exporting your settings again after updating.</p>
 ]]></description>
             <description xml:lang="ja"><![CDATA[
-<h2>Version 2.1.7</h2>
+<h2>Version 2.1.8</h2>
 <ul>
-  <li>ショートカットキー設定の書き出し・取り込みに関する複数の不具合を修正しました。
+  <li>フォルダポップアップ表示の改善
     <ul>
-      <li>全タブ共通のショートカットキーが書き出されていなかった問題を修正しました。</li>
-      <li>フォルダポップアップやエイリアスに割り当てたショートカットキー、お気に入りが正しく復元されない問題を修正しました。</li>
-      <li>設定の取り込み時に、既存の割り当てが意図せず変更・削除されることがある問題を修正しました。</li>
+      <li>リストの背景色交互表示に自動モードを追加し、Uiを改善</li>
     </ul>
   </li>
-  <li>ショートカットキーの競合判定と、登録時の確認画面に表示される変更内容を修正しました。</li>
-  <li>環境設定＞ショートカットで、一覧が「読み込み中」のまま表示されないことがある問題を修正しました。</li>
-  <li>AppleScriptからScripta!を操作する際、同じスクリプトがエイリアス経由でも登録されていると、Script-IDの重複と判定され、実行できなくなる問題を修正しました。</li>
-  <li>自動アップデート用フレームワークのSparkleを2.11.0に更新しました。</li>
-  <li>その他、細かな不具合を修正しました。</li>
+  <li>バグフィックス
+    <ul>
+      <li>ショートカットキーが機能しなくなることがある問題を修正</li>
+    </ul>
+  </li>
+  <li>その他UIや機能、AppleScript周りのバグを修正</li>
 </ul>
-<p><strong>ショートカットキー設定をバックアップされている方へ</strong></p>
-<p>以前のバージョンで書き出した設定には、全タブ共通のショートカットキーなどが含まれていない場合があります。アップデート後に、改めて設定を書き出しておくことをおすすめします。</p>
 ]]></description>
-            <enclosure url="https://github.com/Yamonov/Scripta/releases/download/v2.1.7/Scripta-2.1.7.zip" length="34195942" type="application/octet-stream" sparkle:edSignature="cuLq15HQsRO+pur24Nuw0yyqQD8sejlcWC0W5cXQPFYh6kin04xVd9fEkYteY9RDParZUbHy8bNi+wOuUQnNCQ=="/>
+            <enclosure url="https://github.com/Yamonov/Scripta/releases/download/v2.1.8/Scripta.zip" length="34276244" type="application/octet-stream" sparkle:edSignature="qLyjLbzK/ipxi8hg2NuT9ApJ1jLH2Ejd9cG8Ifwue8vIqm0VmMTLppYQI54aiA+iLUS2Rd4pU6LykqCV6VNcCA=="/>
         </item>
     </channel>
 </rss>
